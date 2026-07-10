@@ -1,0 +1,39 @@
+{
+  "kpis": {
+    "total_patients": 303,
+    "prevalence": 45.5,
+    "male_prev": 55.1,
+    "female_prev": 25.0,
+    "avg_age_disease": 56.6,
+    "avg_age_no": 52.5,
+    "avg_chol_disease": 251.0,
+    "high_risk_55plus": 59.1
+  },
+  "lr_metrics": {
+    "accuracy": 85.2,
+    "precision": 85.2,
+    "recall": 82.1,
+    "f1": 83.6,
+    "auc": 0.924
+  },
+  "rf_metrics": {
+    "accuracy": 82.0,
+    "precision": 87.0,
+    "recall": 71.4,
+    "f1": 78.4,
+    "auc": 0.924
+  },
+  "top_features": [
+    "thal",
+    "cp",
+    "thalach",
+    "oldpeak",
+    "ca"
+  ],
+  "n_train": 242,
+  "n_test": 61,
+  "class_balance": {
+    "0": 165,
+    "1": 138
+  }
+}
